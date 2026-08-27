@@ -21,12 +21,7 @@ const projects = [
     image: "/softtrust.png",
     description:
       "Developed a modern corporate website with responsive UI, reusable React components, animations, SEO-friendly pages, and optimized performance.",
-    technologies: [
-      "React.js",
-      "Next.js",
-      "Tailwind CSS",
-      "JavaScript",
-    ],
+    technologies: ["React.js", "Next.js", "Tailwind CSS", "JavaScript"],
     github: "https://github.com/yourusername/softtrust",
     demo: "https://softtrust-demo.vercel.app/",
   },
@@ -37,22 +32,17 @@ const projects = [
     image: "/admin-dashboard.png",
     description:
       "Designed and developed a responsive admin dashboard with authentication, analytics, CRUD operations, charts, user management, filtering, and dark mode.",
-    technologies: [
-      "React.js",
-      "Tailwind CSS",
-      "Node.js",
-      "MongoDB",
-    ],
+    technologies: ["React.js", "Tailwind CSS", "Node.js", "MongoDB"],
     github: "https://github.com/yourusername/dashboard",
     demo: "https://admin-dashboard-alpha-inky-17.vercel.app/",
   },
 
   {
     id: 3,
-    title: "News Application",
-    image: "/inshorts.png",
+    title: "Employee Mng System",
+    image: "/employee1.png",
     description:
-      "A real-time news application using News API with category filters, search functionality, responsive layouts, and optimized user experience.",
+      "A MERN-based employee management platform for managing employees, tasks, attendance, leaves, performance, and reports with role-based access.",
     technologies: [
       "React.js",
       "REST API",
@@ -60,10 +50,9 @@ const projects = [
       "Node.js",
       "MongoDB",
     ],
-    github: "https://github.com/vighneshsapkale2002/News-Application",
-    demo: "https://your-demo-link.com",
+    github: "https://github.com/vighneshsapkale2002",
+    demo: "https://tfl-employee-mng.vercel.app/",
   },
-
 ];
 
 const getIcon = (tech) => {
@@ -89,20 +78,14 @@ const getIcon = (tech) => {
 
 const Projects = () => {
   return (
-    <section
-      id="projects"
-      className="bg-slate-900 text-white py-20 px-6"
-    >
+    <section id="projects" className="bg-slate-900 text-white py-20 px-6">
       <div className="max-w-7xl mx-auto">
-
         <div className="text-center mb-16">
           <p className="uppercase tracking-[5px] text-cyan-400 font-semibold">
             Portfolio
           </p>
 
-          <h2 className="text-5xl font-bold mt-3">
-            Featured Projects
-          </h2>
+          <h2 className="text-5xl font-bold mt-3">Featured Projects</h2>
 
           <div className="w-24 h-1 bg-cyan-400 mx-auto mt-5 rounded-full"></div>
 
@@ -113,14 +96,11 @@ const Projects = () => {
         </div>
 
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-
           {projects.map((project) => (
-
             <div
               key={project.id}
               className="bg-slate-800 rounded-2xl overflow-hidden border border-slate-700 hover:border-cyan-400 transition duration-300 hover:-translate-y-2 shadow-xl"
             >
-
               <img
                 src={project.image}
                 alt={project.title}
@@ -128,19 +108,12 @@ const Projects = () => {
               />
 
               <div className="p-6">
+                <h3 className="text-2xl font-bold mb-4">{project.title}</h3>
 
-                <h3 className="text-2xl font-bold mb-4">
-                  {project.title}
-                </h3>
-
-                <p className="text-gray-300 leading-7">
-                  {project.description}
-                </p>
+                <p className="text-gray-300 leading-7">{project.description}</p>
 
                 <div className="flex flex-wrap gap-3 mt-6">
-
                   {project.technologies.map((tech, index) => (
-
                     <span
                       key={index}
                       className="flex items-center gap-2 bg-slate-700 px-4 py-2 rounded-full text-sm"
@@ -148,13 +121,10 @@ const Projects = () => {
                       {getIcon(tech)}
                       {tech}
                     </span>
-
                   ))}
-
                 </div>
 
                 <div className="flex gap-4 mt-8">
-
                   <a
                     href={project.github}
                     target="_blank"
@@ -174,17 +144,11 @@ const Projects = () => {
                     <FaExternalLinkAlt />
                     Live Demo
                   </a>
-
                 </div>
-
               </div>
-
             </div>
-
           ))}
-
         </div>
-
       </div>
     </section>
   );
