@@ -37,7 +37,7 @@ const About = () => {
               />
 
               <div className="absolute -bottom-5 -right-5 bg-cyan-500 text-black font-bold px-5 py-3 rounded-xl">
-                1+ Years Experience
+                2+ Years Experience
               </div>
             </div>
           </div>
