@@ -75,7 +75,7 @@ const About = () => {
                 </h4>
 
                 <p className="text-gray-400 mt-2">
-                  1+ Years Professional Experience
+                  2+ Years Professional Experience
                 </p>
               </div>
 
@@ -87,7 +87,7 @@ const About = () => {
                 </h4>
 
                 <p className="text-gray-400 mt-2">
-                  15+ React & Full Stack Projects
+                  20+ React & Full Stack Projects
                 </p>
               </div>
 
